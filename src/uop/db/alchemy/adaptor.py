@@ -1,7 +1,7 @@
 from multiprocessing import connection
 from uop.core import db_collection as db_coll, database
 from uop.core.collections import uop_collection_names
-from pydantic import BaseModel
+from uop.meta.schemas.meta import BaseModel
 from sqlalchemy import (
     inspect,
     PrimaryKeyConstraint,

@@ -5,7 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 authors = [{ name = "Samantha Atkins", email = "samantha@sjasoft.com" }]
 requires-python = ">=3.12"
-dependencies = ["pydantic==1.10.7", "sqlalchemy>=2.0.43"]
+dependencies = ["uop-meta", "sqlalchemy>=2.0.43"]
 
 
 [tool.setuptools]
